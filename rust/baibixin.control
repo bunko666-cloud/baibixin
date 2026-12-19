@@ -1,0 +1,6 @@
+comment = 'baibixin (白鼻心): Taiwan-native PostgreSQL data masking, deterministic pseudonymization & JSONB redaction extension'
+default_version = '@CARGO_VERSION@'
+module_pathname = '$libdir/baibixin'
+relocatable = false
+superuser = true
+trusted = true
